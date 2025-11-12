@@ -11,6 +11,8 @@ This project demonstrates the **Java 17 sealed interface** feature using a simpl
 ---
 
 ## 📁 Folder Structure
+
+```bash
 java17-sealed-payment/
 ├── README.md
 └── src/
@@ -22,3 +24,4 @@ java17-sealed-payment/
                 ├── CashPayment.java
                 └── PaymentSystem.java
 
+```
